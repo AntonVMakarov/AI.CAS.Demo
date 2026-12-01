@@ -50,7 +50,6 @@ internal sealed class AssumptionResultResolver
                         r => r.Kind == AssumptionRuleResultKind.Conflict ||
                         r.Kind == AssumptionRuleResultKind.Proved)
                     .Select(r => r.RuleId)
-                    .Distinct(StringComparer.Ordinal)
                     .ToArray()
                 );
         }
@@ -62,7 +61,6 @@ internal sealed class AssumptionResultResolver
                 results
                     .Where(r => r.Kind == AssumptionRuleResultKind.Proved)
                     .Select(r => r.RuleId)
-                    .Distinct(StringComparer.Ordinal)
                     .ToArray()
                     );
         }
@@ -73,7 +71,7 @@ internal sealed class AssumptionResultResolver
                 results
                     .Where(r => r.Kind == AssumptionRuleResultKind.Inconclusive)
                     .Select(r => r.RuleId)
-                    .Distinct(StringComparer.Ordinal).ToArray()) : 
+                    .ToArray()) : 
             AssumptionAnswer.NoEvidence();
     }
 }

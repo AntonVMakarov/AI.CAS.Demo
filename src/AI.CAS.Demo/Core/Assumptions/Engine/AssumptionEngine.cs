@@ -163,9 +163,6 @@ public sealed class AssumptionEngine : IAssumptionEngine
     /// </returns>
     private static IReadOnlyList<IAssumptionRule> CreateDefaultRules()
     {
-        // Резолвер результатов правил
-        AssumptionResultResolver resolver = new AssumptionResultResolver();
-
         // Правило для ответа на запросы только по точным явно сохраненным фактам:
         ExplicitFactRule explicitRule = new ExplicitFactRule();
 

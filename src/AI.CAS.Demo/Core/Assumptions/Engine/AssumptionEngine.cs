@@ -55,7 +55,7 @@ public sealed class AssumptionEngine : IAssumptionEngine
     /// <exception cref="ArgumentException">
     /// Возникает, если список правил (знаний) содержит отсутствующий элемент.
     /// </exception>
-    private AssumptionEngine(IReadOnlyList<IAssumptionRule> rules)
+    internal AssumptionEngine(IReadOnlyList<IAssumptionRule> rules)
     {
         ArgumentNullException.ThrowIfNull(rules);
 

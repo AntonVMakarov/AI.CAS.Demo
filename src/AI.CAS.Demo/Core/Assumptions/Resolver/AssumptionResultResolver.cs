@@ -46,7 +46,9 @@ internal sealed class AssumptionResultResolver
         {
             return AssumptionAnswer.Conflict(
                 results
-                    .Where(r => r.Kind == AssumptionRuleResultKind.Conflict)
+                    .Where(
+                        r => r.Kind == AssumptionRuleResultKind.Conflict ||
+                        r.Kind == AssumptionRuleResultKind.Proved)
                     .Select(r => r.RuleId)
                     .Distinct(StringComparer.Ordinal)
                     .ToArray()

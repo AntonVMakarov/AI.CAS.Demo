@@ -14,9 +14,7 @@ namespace AI.CAS.Core.Assumptions;
 /// 1. <see cref="ExplicitFactRule"/> читает точные явно заданные факты.
 /// 2. <see cref="IntegerNumberRule"/> отвечает на очевидные свойства целых чисел.
 ///
-/// На данном этапе возвращается первый полученный ответ. Это приводит к зависимости от 
-/// порядка правил, что не очень хорошо и в будущем потребуется Resolver, который будет согласовывать результаты
-/// независимых источников.
+/// Финальное согласование результатов осуществляется с помощью резолвера <see cref="AssumptionResultResolver"/>.
 /// </summary>
 public sealed class AssumptionEngine : IAssumptionEngine
 {

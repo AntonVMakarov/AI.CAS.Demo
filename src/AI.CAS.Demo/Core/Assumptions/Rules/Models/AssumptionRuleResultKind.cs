@@ -16,7 +16,6 @@ internal enum AssumptionRuleResultKind
 
     /// <summary>
     /// Поставщик безопасно доказал истинность или ложность утверждения.
-    /// Конкретное значение хранится отдельно в <see cref="AssumptionProviderResult.ProvedTruthValue"/>.
     /// </summary>
     Proved = 1,
 

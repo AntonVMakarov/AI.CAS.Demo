@@ -41,6 +41,11 @@ public sealed record AssumptionFact
     {
         ArgumentNullException.ThrowIfNull(atom);
 
+        if (!Enum.IsDefined(truthValue))
+        {
+            throw new ArgumentOutOfRangeException(nameof(truthValue));
+        }
+
         Atom = atom;
         TruthValue = truthValue;
     }

@@ -165,7 +165,7 @@ public sealed class AssumptionEngine : IAssumptionEngine
         ExplicitFactRule explicitRule = new ExplicitFactRule();
 
         // Правило для ответа на запросы по числовым значениям:
-        IntegerNumberRule numberRule = new IntegerNumberRule();
+        NumericLiteralRule numberRule = new NumericLiteralRule();
 
         // TODO: Сюда нужно добавлять новые правила:
 

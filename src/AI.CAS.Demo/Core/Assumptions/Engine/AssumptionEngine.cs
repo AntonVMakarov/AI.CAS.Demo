@@ -12,7 +12,7 @@ namespace AI.CAS.Core.Assumptions;
 /// Для работы класс использует небольшой упорядоченный список правил (знаний).
 ///
 /// 1. <see cref="ExplicitFactRule"/> читает точные явно заданные факты.
-/// 2. <see cref="IntegerNumberRule"/> отвечает на очевидные свойства целых чисел.
+/// 2. <see cref="NumericLiteralRule"/> отвечает на очевидные свойства целых чисел.
 ///
 /// Финальное согласование результатов осуществляется с помощью резолвера <see cref="AssumptionResultResolver"/>.
 /// </summary>

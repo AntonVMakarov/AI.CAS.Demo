@@ -50,6 +50,16 @@ public static class ScalarAssumptions
         [AssumptionPredicateKind.NonFinite] = Values.Infinity
     };
 
+
+    /// <summary>
+    /// Проверяет, задана ли для предиката маска допустимых значений.
+    /// </summary>
+    internal static bool Supports(AssumptionPredicateKind predicate)
+    {
+        return Meaning.ContainsKey(predicate);
+    }
+
+
     public static bool TryCreate(
             IEnumerable<AssumptionFact> input,
             [NotNullWhen(true)] out AssumptionSet? result,

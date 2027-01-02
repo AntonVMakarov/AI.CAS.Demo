@@ -161,21 +161,12 @@ public sealed class AssumptionEngine : IAssumptionEngine
     /// </returns>
     private static IReadOnlyList<IAssumptionRule> CreateDefaultRules()
     {
-        // Правило для ответа на запросы только по точным явно сохраненным фактам:
-        ExplicitFactRule explicitRule = new ExplicitFactRule();
-
-        // Правило для ответа на запросы по числовым значениям:
-        NumericLiteralRule numberRule = new NumericLiteralRule();
-
-        // TODO: Сюда нужно добавлять новые правила:
-
-        IAssumptionRule[] rules =
+        return
         [
-            explicitRule,
-            numberRule,
+            // TODO: Сюда нужно добавлять новые правила:
+            new ExplicitFactRule(),
+            new NumericLiteralRule(),
+            new ScalarInferenceRule()
         ];
-
-        // Возвращаем список правил:
-        return rules;
     }
 }

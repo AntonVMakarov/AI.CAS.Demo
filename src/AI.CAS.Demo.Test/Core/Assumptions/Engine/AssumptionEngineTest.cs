@@ -48,7 +48,7 @@ public class AssumptionEngineTest
             new[]
             {
                 "explicit.fact.rule",
-                "integer.number.rule"
+                "numeric.literal.rule"
             },
             answer.RuleIds.ToArray());
     }
